@@ -491,6 +491,17 @@ The Frictionless Data project develops open source standards and software that c
  </div>
 </div>
 
+<!-- SaaSCity Open Datasets -->
+<div class="w-full md:w-1/3 feature flex justify-center">
+ <div class="px-8 text-center">
+   <a href="https://github.com/best-directories/saas-launch-datasets-2026" target="_blank">
+     <img src="/img/adoption/saascity.png" style="width: 200px; border:dashed 1px #555; padding: 10px; border-radius: 10px;" />
+     <h3>SaaSCity Open Datasets</h3>
+   </a>
+   <p><a href="https://saascity.io" target="_blank">SaaSCity</a> publishes 20 CC-BY-4.0 datasets (8,140 rows) covering indie SaaS launch survival, directory authority benchmarks, and cloud TCO packaged with the Tabular Data Package specification (<code>datapackage.json</code>).</p>
+ </div>
+</div>
+
 </div>
 </div>
 
